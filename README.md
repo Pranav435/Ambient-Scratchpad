@@ -4,6 +4,8 @@ _A lightweight, AI-augmented note-taking app for macOS that lives in your menuba
 
 Ambient Scratchpad is built for fast capture and intelligent recall. Every note is more than just text: it's enriched with **AI classification, tags, summaries, embeddings, and semantic connections**.
 
+There's more about Ambient Scratchpad on [Pranav Bhaven Savla's website](https://blindiephoenix.com/work/ambient).
+
 ---
 
 ## ✨ Why Ambient Scratchpad?
